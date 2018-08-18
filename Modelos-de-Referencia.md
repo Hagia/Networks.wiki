@@ -3,10 +3,10 @@ Este modelo cuenta con 4 capas de abstracción.
 # Modelo OSI (Open System Interconnection)
 El modelo OSI creado por la ISO es un modelo posterior al modelo TCP/IP y cuenta con 7 capas de abstracción.
 ## Problemas
-1*. Mala sincronización.
-2*. Mala tecnología.
-3*. Malas implementaciones.
-4*. Mala política
+* Mala sincronización: falta de sinergia entre la investigación y la inversión.
+* Mala tecnología: fallas en los modelos y protocolos; alta complejidad; repetición de protocolos
+* Malas implementaciones: dificultad de implementación debido su estructura.
+* Mala política
 # Modelo TCP/IP vs. Modelo OSI
 ## Similitudes
 * Basados en pilas de protocolos independientes
