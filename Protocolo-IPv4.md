@@ -2,7 +2,7 @@ Todas las capas gestinan los datos con distintas unidades, la capa física manej
 # Encabezado
 Tiene 20 bytes fijos y una parte opcional de longitud variable.
 * **Versión**: registro de la versión de protocolo del datagrama.
-* **IHL()** indica la longitud del encabezado en palabras de 32 bits. El valor mínimo es 5 y el máximo es 15.
+* **IHL(Internet Header Length)** indica la longitud del encabezado en palabras de 32 bits. El valor mínimo es 5 y el máximo es 15.
 * **Servicio diferenciado** sirve para marca el paquete con su clase de servicio en los 6 bits superiores y para notificar congestión en los 2 bits inferiores.
 * **Longitud total** indica la longitud de todo el datagrama.
 * **Identificación** permite definir cucal es el paquete al que pertenece un fragmento. Esta valor es igual para todos los fragmentos de un mismo paquete
