@@ -7,4 +7,14 @@ Tiene 20 bytes fijos y una parte opcional de longitud variable.
 * **Longitud total** indica la longitud de todo el datagrama.
 * **Identificación** permite definir cucal es el paquete al que pertenece un fragmento. Esta valor es igual para todos los fragmentos de un mismo paquete
 * **DF** y **MF** son campos de un bit que indican la framentación del paquete. DF(Don't Fragment) para evitar que el enrutador particione el paquete y MF(More Fragment) para reconocer los fragmentos de un paquete.
-* **Desplazamiento del fragmento** indica la posición de un fragmento dentro de cierto paquete. Todos los fragmentos deben ser multiplos de 8 bytes excepto el último.
+* **Desplazamiento del fragmento** es un campo de 13 bits que indica la posición de un fragmento dentro de cierto paquete. Todos los fragmentos deben ser multiplos de 8 bytes (unidad de fragmento), excepto el último.
+* **TtL** indica un tiempo de vida máximo de paquete que se decrementa cada vez que hay un salto de enrutador.
+* **Protocolo** permite, una vez un paquete está completo, saber a que proceso de transporte entregarlo.
+* **Suma de verificación de encabezado** es útil para detectar errores durante el paquete del viaje a través de la red.
+* **Dirección de origen** y **dirección de destino** indican los direcciones IP de las interfaces de salida y llegada del paquete.
+## Opciones
+Permite adicionar información no presenta en la versión inicial. Cada opción tiene un código de un byte al inicio que lo identifica y luego uno o más bytes de datos.
+* **Seguridad** sirve para indicar la confidencialidad de la información.
+* **Enrutamiento estricto** permite proveer la ruta origen-destino con una secuencia de direcciones IP.
+* **Enrutamiento libre** provee una ruta con ciertas direcciones IP por la que debe pasar el paquete pero deja libre direcciones diferentes a estas.
+* **Registrar ruta** le indica a los enrutadores que dejen su ruta en la sección de opciones.
