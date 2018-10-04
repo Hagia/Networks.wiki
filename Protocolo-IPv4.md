@@ -2,13 +2,13 @@ Todas las capas gestinan los datos con distintas unidades, la capa física manej
 # Encabezado
 Tiene 20 bytes fijos y una parte opcional de longitud variable.
 * **Versión**: registro de la versión de protocolo del datagrama.
-* **IHL(Internet Header Length)** indica la longitud del encabezado en palabras de 32 bits. El valor mínimo es 5 y el máximo es 15.
+* **IHL (Internet Header Length)** indica la longitud del encabezado en palabras de 32 bits. El valor mínimo es 5 y el máximo es 15.
 * **Servicio diferenciado** sirve para marca el paquete con su clase de servicio en los 6 bits superiores y para notificar congestión en los 2 bits inferiores.
 * **Longitud total** indica la longitud de todo el datagrama.
 * **Identificación** permite definir cucal es el paquete al que pertenece un fragmento. Esta valor es igual para todos los fragmentos de un mismo paquete
 * **DF** y **MF** son campos de un bit que indican la framentación del paquete. DF(Don't Fragment) para evitar que el enrutador particione el paquete y MF(More Fragment) para reconocer los fragmentos de un paquete.
 * **Desplazamiento del fragmento** es un campo de 13 bits que indica la posición de un fragmento dentro de cierto paquete. Todos los fragmentos deben ser multiplos de 8 bytes (unidad de fragmento), excepto el último.
-* **TtL** indica un tiempo de vida máximo de paquete que se decrementa cada vez que hay un salto de enrutador.
+* **TtL (Time to Live)** indica un tiempo de vida máximo de paquete que se decrementa cada vez que hay un salto de enrutador.
 * **Protocolo** permite, una vez un paquete está completo, saber a que proceso de transporte entregarlo.
 * **Suma de verificación de encabezado** es útil para detectar errores durante el paquete del viaje a través de la red.
 * **Dirección de origen** y **dirección de destino** indican los direcciones IP de las interfaces de salida y llegada del paquete.
